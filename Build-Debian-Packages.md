@@ -3,7 +3,7 @@ HeeksCAD requires libarea, this section will explain how to build and install li
 
 ## Install build dependencies ##
 ```
-sudo apt-get install git build-essential debhelper cmake libboost-python-dev
+sudo apt-get install git build-essential debhelper cmake libboost-python-dev python-dev
 ```
 
 ## Fetch sources ##
@@ -69,4 +69,4 @@ sudo dpkg -i *heeks*.deb
 
 # Optionnal: HeeksCNC #
 If you want to use HeeksCNC, CAM plugin, have a look to:
-https://github.com/Heeks/heekscnc/wiki/BuildDebianPackages
+https://github.com/Heeks/heekscnc/wiki/Build-Debian-Packages
