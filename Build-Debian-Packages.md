@@ -40,6 +40,13 @@ On more recent system:
 sudo apt-get install liboce-visualization-dev libwxgtk2.8-dev libgtkglext1-dev python-dev
 ```
 
+
+For Ubuntu 16:
+```
+sudo apt-get install liboce-visualization-dev libwxgtk3.0-dev libgtkglext1-dev python-dev
+```
+
+
 ## Fetch sources ##
 
 ```
