@@ -68,6 +68,11 @@ If you want a fully translated version:
 sudo apt-get install wx2.8-i18n
 ```
 
+For Ubuntu 16:
+```
+sudo apt-get install wx3.0-i18n
+```
+
 ## Install packages ##
 ```
 cd ..
