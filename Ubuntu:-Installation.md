@@ -13,7 +13,7 @@ HeeksCNC and related tools (HeeksCAD, libarea, OpenCAMLib) are daily packaged in
 
 Note: this PPA provides development versions of HeeksCNC, HeeksCAD, libarea and OpenCAMLib.
 
-Supported versions: Precise (12.04 LTS), Trusty (14.04 LTS), Vivid (15.04), Wily (15.10).
+Supported versions: Precise (12.04 LTS), Trusty (14.04 LTS), Vivid (15.04), Wily (15.10), Bionic Beaver (18.04)
 
 Add [heekscnc-devel PPA](https://launchpad.net/~neomilium/+archive/heekscnc-devel) to your repositories list:
 ```
