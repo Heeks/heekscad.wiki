@@ -29,6 +29,7 @@ Install HeeksCNC:
 ```
 sudo apt-get install heekscnc
 ```
+Note for new versions of Ubuntu 18.04+: 1) step update not needed (done automatically by add-apt-repository step) 2) use _apt_ command instead of _apt-get_ (recommended by Ubuntu)
 
 # Build it the Debian way #
 
