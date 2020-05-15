@@ -32,7 +32,7 @@ Get libarea source code:
 
 copy all the dlls from C:\OpenCASCADE6.5.2\ros\win32\vc8\bin to C:\Dev\HeeksCAD1.0 copy all the dlls from C:\OpenCASCADE6.5.2\3rdparty\win32\tbb\bin to C:\Dev\HeeksCAD1.0 copy the dlls from C:\OpenCASCADE6.5.2\3rdparty\win32\freeimage\bin to C:\Dev\heekscad
 
-Open "C:\Dev\heekscad\src\HeeksCAD VC2008.sln" with Visual Studio 2008. Change configuration to "Unicode Release"
+Open "C:\Dev\heekscad\trunk\src\HeeksCAD VC2008.sln" with Visual Studio 2008. Change configuration to "Unicode Release"
 
 Press "Build Solution"
 
